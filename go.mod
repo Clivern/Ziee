@@ -20,7 +20,7 @@ require (
 	github.com/lib/pq v1.12.3
 	github.com/nats-io/nats.go v1.55.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/qdrant/go-client v1.20.1
+	github.com/qdrant/go-client v1.21.0
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/resend/resend-go/v4 v4.12.0
 	github.com/rs/zerolog v1.35.1
@@ -31,7 +31,7 @@ require (
 	github.com/stripe/stripe-go/v87 v87.1.0
 	github.com/tmc/langchaingo v0.1.15
 	golang.org/x/crypto v0.58.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
